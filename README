@@ -1,0 +1,24 @@
+Game K
+    Description
+        The game "K" is based on the popular 2048 game, but instead of numbers, it uses letters. The player controls tiles that can be moved in four directions, combining them when matching tiles with the same letter. 
+        The game ends when a tile with the letter 'K' appears on the board.
+
+    The following letters are used in the game, each with its own value:
+        A = 2
+        B = 4
+        C = 8
+        D = 16
+        E = 32
+        F = 64
+        G = 128
+        H = 256
+        I = 512
+        J = 1024
+        K = 2048 (winning tile)
+
+    The project consists of several modules:
+        game — the main game logic.
+        hof — module for working with the Hall of Fame.
+        ui — module for displaying the game board on the screen.
+    
+    Each module implements the corresponding functions necessary to handle the game's tasks, including updating the game state, processing user input, displaying the current game status, and saving/loading high scores.
